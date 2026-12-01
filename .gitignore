@@ -1,0 +1,9 @@
+# Repositório público: só os arquivos do site entram.
+# Tudo é ignorado, exceto a lista abaixo.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/style.css
+!/photo.jpg
+!/cv.pdf
